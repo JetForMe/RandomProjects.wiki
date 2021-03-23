@@ -10,4 +10,4 @@ Hmm, there are restrictions on long-duration balloons, as discussed [here](https
 * [Overview of Zero Pressure Balloons and Independent Manufacturing Design](http://space.uah.edu/assets/files/manuscript_Ransdell.pdf)
 * [TinyGS](https://tinygs.org/)
 * LaunchWithUs Regs [Interpretation](https://launchwithus.com/lwu-blog/2016/01/21/high-altitude-weather-balloon-laws-and-regulations).
-* FAA [regs](https://www.govinfo.gov/content/pkg/CFR-2018-title14-vol2/xml/CFR-2018-title14-vol2-part101.xml).
+* FAA [regs](https://www.govinfo.gov/content/pkg/CFR-2018-title14-vol2/xml/CFR-2018-title14-vol2-part101.xml) (Subpart D).
