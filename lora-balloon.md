@@ -4,6 +4,12 @@ I recently learned about LoRa Satellites and [TinyGS](https://tinygs.org/). Itch
 
 Hmm, there are restrictions on long-duration balloons, as discussed [here](https://www.eoss.org/faq/zero_pressure).
 
+## Regulatory Hurdles
+
+FAA [regs](https://www.govinfo.gov/content/pkg/CFR-2018-title14-vol2/xml/CFR-2018-title14-vol2-part101.xml) (Subpart D)
+
+A balloon under 60,000 feet in the US cannot fly at night without appropriate lighting; or with less than five miles visibility. A balloon cannot fly “At any altitude where there are clouds or obscuring phenomena of more than five-tenths coverage.”
+
 ## Links
 
 * [Low Cost, High Endurance, Altitude-Controlled Latex Balloon for Near-Space Research](http://asl.stanford.edu/wp-content/papercite-data/pdf/Suskho.Tedjarati.ea.AERO2017.pdf)
