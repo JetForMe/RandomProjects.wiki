@@ -9,3 +9,4 @@ Hmm, there are restrictions on long-duration balloons, as discussed [here](https
 * [Low Cost, High Endurance, Altitude-Controlled Latex Balloon for Near-Space Research](http://asl.stanford.edu/wp-content/papercite-data/pdf/Suskho.Tedjarati.ea.AERO2017.pdf)
 * [Overview of Zero Pressure Balloons and Independent Manufacturing Design](http://space.uah.edu/assets/files/manuscript_Ransdell.pdf)
 * [TinyGS](https://tinygs.org/)
+* LaunchWithUs Regs [Interpretation](https://launchwithus.com/lwu-blog/2016/01/21/high-altitude-weather-balloon-laws-and-regulations).
